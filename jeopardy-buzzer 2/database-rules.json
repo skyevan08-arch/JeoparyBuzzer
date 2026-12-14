@@ -5,12 +5,12 @@
     "show": {
       ".read": "auth != null",
       "state": {
-        ".write": "auth != null && auth.uid === 'REPLACE_WITH_HOST_UID'",
+        ".write": "auth != null && auth.uid === '7GMSphHHL8Ue2JY50oLK2vq1XR72'",
         ".validate": "newData.hasChildren(['round','number','open']) && newData.child('round').isString() && newData.child('number').isNumber() && newData.child('open').isBoolean()"
       },
       "teams": {
         "$slot": {
-          ".write": "($slot === '1' || $slot === '2' || $slot === '3' || $slot === '4') && ((auth != null && auth.uid === 'REPLACE_WITH_HOST_UID') || (auth != null && (!data.exists() || data.child('uid').val() === '') && newData.child('uid').val() === auth.uid && root.child('show/teams/1/uid').val() !== auth.uid && root.child('show/teams/2/uid').val() !== auth.uid && root.child('show/teams/3/uid').val() !== auth.uid && root.child('show/teams/4/uid').val() !== auth.uid))",
+          ".write": "($slot === '1' || $slot === '2' || $slot === '3' || $slot === '4') && ((auth != null && auth.uid === '7GMSphHHL8Ue2JY50oLK2vq1XR72') || (auth != null && (!data.exists() || data.child('uid').val() === '') && newData.child('uid').val() === auth.uid && root.child('show/teams/1/uid').val() !== auth.uid && root.child('show/teams/2/uid').val() !== auth.uid && root.child('show/teams/3/uid').val() !== auth.uid && root.child('show/teams/4/uid').val() !== auth.uid))",
           ".validate": "newData.hasChildren(['name','uid']) && newData.child('name').isString() && newData.child('name').val().length > 0 && newData.child('name').val().length <= 32 && newData.child('uid').isString()"
         }
       },
